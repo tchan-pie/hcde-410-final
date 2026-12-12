@@ -23,3 +23,6 @@ not ask any studio for permission.
 1. Download or clone the repo
 2. Open 'proposal.ipynb' in VS Code or Jupyter.
 3. Run all cells from top to bottom. You need Python with 'pandas' and 'matplotlib'.
+
+## AI use
+I used Claude for planning, code help, and fixing errors in text. See full AI use statement at the end of 'proposal.ipynb'.
